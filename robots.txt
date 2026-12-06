@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mattg940.github.io/claude-certification-study-guide-2027/sitemap.xml

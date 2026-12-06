@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DeskSide Academy | Free 2027 Anthropic Claude Certification Mock Exam & Study Hub</title>
+  <meta name="description" content="Free interactive 2027 Anthropic Claude Certification diagnostic exam (CCAR-F, CCAO-F, CCDV-F, CCAR-P v1.1) with per-option architectural rationales, domain checklists, and 100 free Udemy launch study seats." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="DeskSide Academy — Free 2027 Anthropic Claude Certification Diagnostic Simulator" />
+  <meta property="og:description" content="Test your readiness across CCAR-F, CCAO-F, CCDV-F, and CCAR-P v1.1 with original scenario-based questions and full per-option rationales." />
+  <meta property="og:url" content="https://mattg940.github.io/claude-certification-study-guide-2027/" />
+  <meta property="og:image" content="https://mattg940.github.io/claude-certification-study-guide-2027/assets/deskside_academy_banner.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="DeskSide Academy — Free 2027 Claude Certification Mock Exam" />
+  <meta name="twitter:description" content="16 original scenario questions across CCAR-F, CCAO-F, CCDV-F, and CCAR-P v1.1 + 100 free Udemy launch seats per track." />
+  <meta name="twitter:image" content="https://mattg940.github.io/claude-certification-study-guide-2027/assets/deskside_academy_banner.png" />
+  <link rel="icon" type="image/png" href="assets/deskside_academy_logo.png" />
+  <style>
+    :root {
+      --bg: #070d1a;
+      --bg-card: #0f172a;
+      --bg-elev: #16213a;
+      --border: rgba(148, 163, 184, 0.18);
+      --border-strong: rgba(56, 189, 248, 0.45);
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --cyan: #38bdf8;
+      --indigo: #6366f1;
+      --green: #22c55e;
+      --green-bg: rgba(34, 197, 94, 0.12);
+      --red: #f87171;
+      --red-bg: rgba(248, 113, 113, 0.12);
+      --amber: #fbbf24;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: radial-gradient(circle at 18% 0%, rgba(56, 189, 248, 0.12), transparent 40%),
+                  radial-gradient(circle at 85% 12%, rgba(99, 102, 241, 0.14), transparent 42%),
+                  var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    a { color: var(--cyan); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .wrap { max-width: 1060px; margin: 0 auto; padding: 20px 18px 64px; }
+    .topbar {
+      display: flex; align-items: center; justify-content: space-between; gap: 16px;
+      padding: 12px 16px; border-radius: 14px; background: rgba(15, 23, 42, 0.85);
+      border: 1px solid var(--border); backdrop-filter: blur(10px); margin-bottom: 22px;
+      flex-wrap: wrap;
+    }
+    .brand { display: flex; align-items: center; gap: 12px; }
+    .brand img { width: 42px; height: 42px; border-radius: 10px; border: 1px solid var(--border-strong); }
+    .brand-name { font-weight: 800; letter-spacing: 0.04em; font-size: 1rem; }
+    .brand-sub { font-size: 0.78rem; color: var(--muted); }
+    .top-links { display: flex; gap: 10px; flex-wrap: wrap; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: 9px 15px; border-radius: 10px; font-weight: 600; font-size: 0.88rem;
+      border: 1px solid var(--border); background: var(--bg-elev); color: var(--text);
+      cursor: pointer; transition: transform 0.12s ease, border-color 0.15s ease, background 0.15s ease;
+    }
+    .btn:hover { transform: translateY(-1px); border-color: var(--border-strong); text-decoration: none; }
+    .btn-primary {
+      background: linear-gradient(135deg, #0ea5e9, #6366f1);
+      border-color: transparent; color: #fff;
+    }
+    .btn-primary:hover { filter: brightness(1.08); }
+    .btn-green {
+      background: linear-gradient(135deg, #16a34a, #0d9488);
+      border-color: transparent; color: #fff;
+    }
+    .hero {
+      border-radius: 18px; overflow: hidden; border: 1px solid var(--border);
+      background: var(--bg-card); margin-bottom: 24px;
+    }
+    .hero-banner { width: 100%; display: block; max-height: 200px; object-fit: cover; border-bottom: 1px solid var(--border); }
+    .hero-body { padding: 24px 26px 26px; }
+    .pill {
+      display: inline-block; padding: 4px 10px; border-radius: 999px; font-size: 0.76rem;
+      font-weight: 700; letter-spacing: 0.03em; background: rgba(56, 189, 248, 0.14);
+      color: var(--cyan); border: 1px solid rgba(56, 189, 248, 0.35); margin-bottom: 10px;
+    }
+    h1 { margin: 0 0 10px; font-size: clamp(1.45rem, 3vw, 2.05rem); line-height: 1.25; }
+    .hero-sub { color: var(--muted); margin: 0 0 18px; max-width: 78ch; }
+    .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 10px; }
+    .stat {
+      background: rgba(22, 33, 58, 0.7); border: 1px solid var(--border);
+      border-radius: 12px; padding: 12px 14px;
+    }
+    .stat strong { display: block; font-size: 1.15rem; color: #fff; }
+    .stat span { font-size: 0.79rem; color: var(--muted); }
+    .tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+    .tab {
+      padding: 10px 14px; border-radius: 11px; border: 1px solid var(--border);
+      background: var(--bg-card); color: var(--muted); font-weight: 700; font-size: 0.86rem;
+      cursor: pointer; transition: all 0.15s ease;
+    }
+    .tab:hover { color: #fff; border-color: var(--border-strong); }
+    .tab.active {
+      background: linear-gradient(135deg, rgba(14, 165, 233, 0.22), rgba(99, 102, 241, 0.25));
+      color: #fff; border-color: var(--cyan);
+    }
+    .card {
+      background: var(--bg-card); border: 1px solid var(--border);
+      border-radius: 16px; padding: 22px 24px; margin-bottom: 22px;
+    }
+    .quiz-meta {
+      display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap;
+      gap: 10px; margin-bottom: 14px; font-size: 0.84rem; color: var(--muted);
+    }
+    .domain-tag {
+      padding: 4px 10px; border-radius: 8px; background: rgba(99, 102, 241, 0.18);
+      color: #c7d2fe; border: 1px solid rgba(99, 102, 241, 0.35); font-weight: 600;
+    }
+    .progress-track {
+      height: 7px; border-radius: 999px; background: rgba(148, 163, 184, 0.16);
+      overflow: hidden; margin-bottom: 18px;
+    }
+    .progress-fill {
+      height: 100%; background: linear-gradient(90deg, var(--cyan), var(--indigo));
+      transition: width 0.25s ease;
+    }
+    .q-text { font-size: 1.03rem; font-weight: 600; margin: 0 0 18px; white-space: pre-line; }
+    .options { display: grid; gap: 10px; margin-bottom: 18px; }
+    .opt {
+      text-align: left; width: 100%; padding: 14px 16px; border-radius: 12px;
+      border: 1px solid var(--border); background: var(--bg-elev); color: var(--text);
+      font-size: 0.94rem; line-height: 1.5; cursor: pointer; display: flex; gap: 12px; align-items: flex-start;
+      transition: border-color 0.15s ease, background 0.15s ease;
+    }
+    .opt:hover:not(:disabled) { border-color: var(--cyan); background: #1c2a4a; }
+    .opt.selected { border-color: var(--cyan); box-shadow: 0 0 0 1px var(--cyan) inset; }
+    .opt.correct { border-color: var(--green); background: var(--green-bg); }
+    .opt.wrong { border-color: var(--red); background: var(--red-bg); }
+    .opt-letter {
+      flex: 0 0 28px; height: 28px; border-radius: 8px; display: inline-flex;
+      align-items: center; justify-content: center; font-weight: 800; font-size: 0.84rem;
+      background: rgba(148, 163, 184, 0.14); color: #fff;
+    }
+    .opt.correct .opt-letter { background: var(--green); color: #052e16; }
+    .opt.wrong .opt-letter { background: var(--red); color: #450a0a; }
+    .rationale-box {
+      border-radius: 12px; padding: 16px 18px; background: rgba(15, 23, 42, 0.9);
+      border: 1px solid var(--border); margin-bottom: 16px;
+    }
+    .rationale-item { padding: 8px 0; border-bottom: 1px solid rgba(148, 163, 184, 0.12); font-size: 0.9rem; }
+    .rationale-item:last-child { border-bottom: none; }
+    .badge-ok { color: var(--green); font-weight: 700; }
+    .badge-no { color: var(--red); font-weight: 700; }
+    .actions { display: flex; gap: 10px; justify-content: space-between; align-items: center; flex-wrap: wrap; }
+    .coupon-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(235px, 1fr)); gap: 14px; }
+    .coupon-card {
+      background: var(--bg-elev); border: 1px solid var(--border); border-radius: 14px;
+      padding: 16px; display: flex; flex-direction: column; justify-content: space-between; gap: 12px;
+    }
+    .coupon-card h3 { margin: 0 0 4px; font-size: 1rem; }
+    .coupon-card p { margin: 0; font-size: 0.83rem; color: var(--muted); }
+    .code-pill {
+      display: inline-block; font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.8rem; padding: 3px 8px; border-radius: 6px;
+      background: rgba(56, 189, 248, 0.12); color: var(--cyan); border: 1px solid rgba(56, 189, 248, 0.3);
+    }
+    .cta-stack { display: flex; flex-direction: column; gap: 8px; }
+    .score-banner {
+      text-align: center; padding: 24px 16px; border-radius: 14px;
+      background: linear-gradient(135deg, rgba(14, 165, 233, 0.16), rgba(99, 102, 241, 0.18));
+      border: 1px solid var(--border-strong); margin-bottom: 18px;
+    }
+    .score-big { font-size: 2.5rem; font-weight: 900; line-height: 1.1; margin: 6px 0; }
+    .lang-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px; margin-top: 12px; }
+    .lang-card {
+      background: rgba(22, 33, 58, 0.6); border: 1px solid var(--border);
+      border-radius: 12px; padding: 14px; font-size: 0.86rem;
+    }
+    footer { text-align: center; color: var(--muted); font-size: 0.8rem; margin-top: 28px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="topbar">
+      <div class="brand">
+        <img src="assets/deskside_academy_logo.png" alt="DeskSide Academy logo" />
+        <div>
+          <div class="brand-name">DESKSIDE ACADEMY</div>
+          <div class="brand-sub">Enterprise AI, Cloud &amp; Data Certification Prep</div>
+        </div>
+      </div>
+      <div class="top-links">
+        <a class="btn" href="https://github.com/Mattg940/claude-certification-study-guide-2027" target="_blank" rel="noopener">GitHub Study Guides</a>
+        <a class="btn btn-primary" href="https://www.udemy.com/user/matt-giron-2/" target="_blank" rel="noopener">Full Udemy Catalog →</a>
+      </div>
+    </header>
+
+    <section class="hero">
+      <img class="hero-banner" src="assets/deskside_academy_banner.png" alt="DeskSide Academy Banner" />
+      <div class="hero-body">
+        <span class="pill">FREE 2027 DIAGNOSTIC SIMULATOR · NO LOGIN REQUIRED</span>
+        <h1>Anthropic Claude Certification Practice Exam Hub</h1>
+        <p class="hero-sub">
+          Test your real production architecture instincts across <strong>CCAR-F / CCA-F</strong>, <strong>CCAO-F</strong>,
+          <strong>CCDV-F</strong>, and <strong>CCAR-P v1.1</strong>. Every question is psychometrically length-balanced and
+          explains both why the winning architecture works and why every distractor fails.
+        </p>
+        <div class="stats">
+          <div class="stat"><strong>16 Free Scenarios</strong><span>4 per track · Instant scoring</span></div>
+          <div class="stat"><strong>1,440 Full Questions</strong><span>24 timed Udemy mock exams</span></div>
+          <div class="stat"><strong>100 Free Launch Seats</strong><span>Per track · Active right now</span></div>
+          <div class="stat"><strong>4 Languages</strong><span>EN · 日本語 · Español · Português</span></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="tabs" id="trackTabs" role="tablist"></div>
+
+    <section class="card" id="quizContainer"></section>
+
+    <section class="card">
+      <span class="pill">LIVE UDEMY LAUNCH COUPONS · VERIFIED ACTIVE</span>
+      <h2 style="margin:4px 0 6px;">Full 6-Exam Practice Suites (360 Original Scenario Qs Each)</h2>
+      <p style="color:var(--muted); margin:0 0 16px; font-size:0.92rem;">
+        Ready to drill full 120-minute timed mocks across every blueprint domain? Grab one of the <strong>100 free launch study seats</strong>
+        per track — or use the 5-day <strong>$9.99 launch code</strong> (valid through Dec 11, 2026) once free seats fill.
+      </p>
+      <div class="coupon-grid" id="couponGrid"></div>
+    </section>
+
+    <section class="card">
+      <span class="pill">GLOBAL MULTI-LANGUAGE CATALOG · 2026–2027</span>
+      <h2 style="margin:4px 0 8px;">Expanding Across English, 日本語, Español &amp; Português</h2>
+      <p style="color:var(--muted); margin:0 0 12px; font-size:0.9rem;">
+        DeskSide Academy publishes 360-question scenario-based certification mock suites across Anthropic Claude, AWS (AIF-C01, MLA-C01, DEA-C01),
+        Databricks, Snowflake, Microsoft Fabric (DP-700) &amp; Azure AI, Google Cloud, NVIDIA, CompTIA SecAI+, and IAPP AIGP.
+      </p>
+      <div class="lang-grid">
+        <div class="lang-card"><strong>🇺🇸 English (Global)</strong><br />4 Anthropic Claude tracks LIVE now. AWS, Databricks, Excel + AI, DP-700 &amp; Snowflake rolling out Dec 2026.</div>
+        <div class="lang-card"><strong>🇯🇵 日本語 (Japan)</strong><br />Anthropic Claude・AWS認定 (AIF-C01/MLA-C01)・Databricks・Snowflakeの日本語模擬試験（全6回・360問）を順次公開予定。</div>
+        <div class="lang-card"><strong>🇪🇸 Español (LATAM &amp; España)</strong><br />Exámenes de práctica en español (360 preguntas con explicación opción por opción) para Claude, AWS, Databricks, Excel + IA y Fabric.</div>
+        <div class="lang-card"><strong>🇧🇷 Português (Brasil)</strong><br />Simulados cronometrados em português (360 questões originais) para Databricks DEA, AWS AIF-C01, Anthropic Claude e Microsoft Fabric.</div>
+      </div>
+    </section>
+
+    <footer>
+      DeskSide Academy · Independent exam preparation by Matthew D. Giron, MBA.<br />
+      Not affiliated with or endorsed by Anthropic. All practice questions are original scenario-based items.
+    </footer>
+  </div>
+
+  <script>
+    const DATA = {"instructorProfileUrl":"https://www.udemy.com/user/matt-giron-2/","repoUrl":"https://github.com/Mattg940/claude-certification-study-guide-2027","tracks":[{"id":"ccar-f","short":"CCAR-F / CCA-F","name":"Claude Certified Architect — Foundations","passScore":"72%","examDuration":"120 min · 60 Qs/exam","audience":"Solution Architects, Principal Engineers & Tech Leads designing production agentic systems","freeCode":"CCARF_FREE100","freeUrl":"https://www.udemy.com/course/claude-certified-architect-ccar-f-cca-f-6-mock-exams/?couponCode=CCARF_FREE100","launchCode":"CCARF_LAUNCH999","launchUrl":"https://www.udemy.com/course/claude-certified-architect-ccar-f-cca-f-6-mock-exams/?couponCode=CCARF_LAUNCH999","referralUrl":"https://www.udemy.com/course/claude-certified-architect-ccar-f-cca-f-6-mock-exams/?referralCode=3989DA254AB4E513038F","guideUrl":"https://github.com/Mattg940/claude-certification-study-guide-2027/blob/main/guides/CCAR-F-study-checklist.md","domains":[{"name":"Agentic Architecture & Orchestration","weight":"27%","topics":"stop_reason state machines, hub-and-spoke subagents, workflows vs. autonomous loops, circuit breakers, human-in-the-loop gates"},{"name":"Claude Code Configuration & Workflows","weight":"20%","topics":"CLAUDE.md hierarchy, Managed Policy controls, PreToolUse/PostToolUse/Stop hooks, headless CI/CD (`claude -p --bare`), Git worktrees"},{"name":"Prompt Engineering & Structured Output","weight":"20%","topics":"XML delimiters, `output_config.format` JSON Schema, `strict: true` tool schemas, few-shot calibration, prompt injection defense"},{"name":"Tool Design & MCP Integration","weight":"18%","topics":"Atomic idempotent tools, stdio vs. Streamable HTTP MCP transports, `.mcp.json`, OAuth 2.1 tenant isolation, `isError: true` recovery"},{"name":"Context Management & Reliability","weight":"15%","topics":"Context rot mitigation, `/compact` vs. `/clear`, 5m vs. 1h prompt caching TTL break-even, Message Batches 50% stacking, 429/529 backoff"}],"questions":[{"trackId":"ccar-f","trackShort":"CCAR-F / CCA-F","domain":"Agentic Architecture & Orchestration","question":"A customer-support orchestration service calls the Claude Messages API with a 1,024-token max_tokens cap while invoking a ticket-update tool that accepts a lengthy markdown summary. In production, the API intermittently returns stop_reason: 'max_tokens' with a partially generated tool_use input block, and the orchestrator currently treats any non-'tool_use' stop_reason as a final user reply. What is the cleanest architectural fix?","options":[{"index":1,"text":"Treat stop_reason: 'max_tokens' as a completed assistant turn, run a regex JSON-repair parser on the partial tool_use payload, and forward any remaining prose to the customer.","explanation":"Incorrect. A response halted by max_tokens is truncated mid-generation; repairing partial JSON risks executing corrupted arguments and never represents a valid final user reply."},{"index":2,"text":"Branch explicitly on stop_reason: 'max_tokens', discard any partial tool_use block, and retry with a larger max_tokens cap or concise continuation.","explanation":"Correct. Treating max_tokens as an explicit non-terminal state prevents executing truncated tool payloads and enables clean budget recovery or continuation."},{"index":3,"text":"Set tool_choice to { type: 'none' } whenever response length passes 500 output tokens and fall back to storing the customer summary as a plain-text comment.","explanation":"Incorrect. Disabling tool calls prevents the agent from executing structured ticket updates and fails to address max_tokens sizing."},{"index":4,"text":"Switch the Messages API call to stream: true because SSE streaming buffers complete tool_use JSON blocks beyond the max_tokens cap.","explanation":"Incorrect. Streaming changes transport delivery via Server-Sent Events but enforces the exact same max_tokens truncation boundary."}],"correctIndex":2,"overallExplanation":"In a production Claude Messages API loop, every stop_reason value requires dedicated state-machine handling; treating max_tokens as end_turn leads to truncated outputs or malformed tool execution."},{"trackId":"ccar-f","trackShort":"CCAR-F / CCA-F","domain":"Claude Code Configuration & Workflows","question":"A newly onboarded platform team pastes a 900-line auto-generated directory listing, full TypeScript style guide, and complete API architecture summary into their root CLAUDE.md file. Over the next week, developers notice Claude Code repeatedly overlooks the exact single-file Vitest command and forgets not to copy patterns from src/legacy/. What is the primary cause and recommended fix?","options":[{"index":1,"text":"Wrap critical lines in the 900-line CLAUDE.md with uppercase IMPORTANT and MUST headers so transformer attention weights prioritize the Vitest and legacy rules.","explanation":"Incorrect. Piling emphasis onto an oversized file causes over-application and does not resolve signal dilution across 900 lines."},{"index":2,"text":"Partition the same 900 lines into ten numbered root markdown files (CLAUDE_01.md through CLAUDE_10.md) and paste them into each developer's opening session prompt via alias.","explanation":"Incorrect. Splitting and pasting identical discoverable boilerplate into every session still exhausts the attention budget and creates maintenance drift."},{"index":3,"text":"Trim CLAUDE.md under ~200 lines to only non-discoverable essentials: exact test/lint commands, legacy pitfalls, and team conventions.","explanation":"Correct. Because CLAUDE.md loads into every session, keeping it concise and limited to facts Claude cannot infer from code prevents critical rules from getting drowned out."},{"index":4,"text":"Delete CLAUDE.md altogether and rely on developers typing custom Vitest invocations and src/legacy/ warnings manually at the start of every session.","explanation":"Incorrect. Removing genuinely non-discoverable facts forces repeated rediscovery and causes teammates to repeat avoidable mistakes across sessions."}],"correctIndex":3,"overallExplanation":"Because CLAUDE.md is loaded on every turn of every session, Anthropic recommends staying under ~200 lines and including only what Claude cannot quickly learn by reading the codebase itself."},{"trackId":"ccar-f","trackShort":"CCAR-F / CCA-F","domain":"Prompt Engineering & Structured Output","question":"Two teams write system prompts for an enterprise support triage agent. Team A writes a 4,000-word brittle if-else decision tree trying to anticipate every phrasing variation; Team B writes two vague sentences ('Be a great support architect and handle tickets properly'). Both fail in production. What does Anthropic's context-engineering guidance call the target design zone between these extremes?","options":[{"index":1,"text":"Zero-instruction prompting, omitting the system prompt entirely so the model infers enterprise triage policies strictly from incoming customer messages.","explanation":"Incorrect. Omitting system guidance leaves the agent without domain boundaries, tone, or policy heuristics."},{"index":2,"text":"The 'right altitude' (Goldilocks zone): clear, structured guidance specific enough to steer reliably yet flexible via strong heuristics.","explanation":"Correct. Anthropic advises writing prompts at the right altitude—neither brittle hardcoded if-else trees nor overly vague assumptions of shared context."},{"index":3,"text":"Maximum token saturation, prepending a full-year archive of resolved customer support transcripts into the system prompt so the model memorizes every past edge case.","explanation":"Incorrect. Dumping massive historical ticket logs into the system prompt causes context rot and explodes inference cost."},{"index":4,"text":"Dynamic prompt rotation, alternating between Team A's exhaustive rulebook and Team B's minimal prompt across odd and even ticket requests to average out variance.","explanation":"Incorrect. Rotating flawed system prompts destroys KV prompt caching and introduces unpredictable routing behavior."}],"correctIndex":2,"overallExplanation":"Effective system prompts sit at the 'right altitude': concise, well-structured sections (e.g., XML tags or Markdown headers) giving concrete heuristics rather than brittle if-else scripts or vague platitudes."},{"trackId":"ccar-f","trackShort":"CCAR-F / CCA-F","domain":"Tool Design & MCP Integration","question":"An engineering team builds a custom desktop AI assistant acting as an MCP Host that connects simultaneously to three MCP Servers: a local Git filesystem server, a remote Sentry observability server, and a remote Postgres analytics server. According to the official MCP architecture specification, how does the Host manage connections to these three servers?","options":[{"index":1,"text":"The MCP Host instantiates a single shared MCP Client runtime that multiplexes Git, Sentry, and Postgres traffic over one aggregated STDIO process pipe.","explanation":"Incorrect. MCP does not multiplex multiple servers over a single client or STDIO pipe; each server gets its own dedicated client connection."},{"index":2,"text":"The three MCP Servers connect directly to one another in a peer-to-peer federation mesh and stream tool results straight to Claude without using an MCP Client.","explanation":"Incorrect. MCP uses a strict client-server architecture mediated by the Host and per-server MCP Clients, not a server-to-server mesh."},{"index":3,"text":"The MCP Host instantiates one dedicated MCP Client per server, each maintaining a 1:1 connection and exposing context back to the Host.","explanation":"Correct. In MCP's participant model, the Host creates one dedicated MCP Client for each connected MCP Server (local STDIO or remote Streamable HTTP)."},{"index":4,"text":"The Claude Messages API hosts all three MCP Servers inside Anthropic's model runtime so no local Host client process is needed.","explanation":"Incorrect. MCP servers run locally or remotely outside model weights and communicate through the AI application's MCP Host and Clients."}],"correctIndex":3,"overallExplanation":"MCP's participant model consists of the MCP Host (the AI application), one dedicated MCP Client per server connection, and each MCP Server providing context and actions."}]},{"id":"ccao-f","short":"CCAO-F","name":"Claude Certified Associate — Foundations (2027)","passScore":"72%","examDuration":"120 min · 60 Qs/exam","audience":"Product Managers, Analysts, Operations Leaders & Enterprise Builders scaling Claude workflows","freeCode":"CCAOF_FREE100","freeUrl":"https://www.udemy.com/course/claude-certified-associate-ccao-f-2027-6-mock-exams/?couponCode=CCAOF_FREE100","launchCode":"CCAOF_LAUNCH999","launchUrl":"https://www.udemy.com/course/claude-certified-associate-ccao-f-2027-6-mock-exams/?couponCode=CCAOF_LAUNCH999","referralUrl":"https://www.udemy.com/course/claude-certified-associate-ccao-f-2027-6-mock-exams/?referralCode=9DDD16F12CCE1B3AFA93","guideUrl":"https://github.com/Mattg940/claude-certification-study-guide-2027/blob/main/guides/CCAO-F-study-checklist.md","domains":[{"name":"Task Definition and Prompting","weight":"20%","topics":"Clear role/constraint framing, XML structure, output rubrics, iterative decomposition for high-stakes business deliverables"},{"name":"Output Evaluation and Quality Control","weight":"18%","topics":"Hallucination checks, grounded citation verification, rubric-based QA, failure-mode auditing"},{"name":"Capability, Model, and Context Selection","weight":"17%","topics":"Haiku vs. Sonnet vs. Opus latency/cost/reasoning trade-offs, extended thinking selection, long-context window hygiene"},{"name":"Workflow Design and Integration","weight":"17%","topics":"Projects, Artifacts, Connectors/MCP integrations, human review checkpoints, repeatable SOP templates"},{"name":"Configuration and Knowledge Management","weight":"14%","topics":"Project instructions, knowledge base curation, freshness hygiene, team-shared prompt standards"},{"name":"Governance, Risk, and Responsible Use","weight":"14%","topics":"PII/confidential data boundaries, enterprise zero-data-retention policies, acceptable-use escalations, audit trails"}],"questions":[{"trackId":"ccao-f","trackShort":"CCAO-F","domain":"Task Definition and Prompting","question":"A B2B software account director asks Claude to \"write a renewal email for enterprise customers.\" The draft returns overly casual, mentions discounts the company does not offer, and runs four paragraphs longer than leadership permits. What is the most effective way to rewrite the prompt brief?","options":[{"index":1,"text":"Repeat the same request in an excited tone and instruct Claude to sound more professional and executive while keeping the message friendly.","explanation":"Vague style adjectives like \"professional\" or \"friendly\" leave word count, required facts, and prohibited claims unspecified, causing recurring drift."},{"index":2,"text":"Define the target executive audience, 150-word limit, formal tone, required renewal dates, and a negative constraint forbidding unapproved discounts.","explanation":"Correct. A complete business prompt brief specifies objective, audience, tone, format/length, required inputs, and explicit negative constraints to block unapproved claims."},{"index":3,"text":"Paste five unrelated marketing newsletters from last year and ask Claude to synthesize their writing style into a fresh customer renewal message.","explanation":"Unrelated marketing newsletters introduce conflicting voices and promotional offers rather than giving Claude clear boundaries for a renewal notice."},{"index":4,"text":"Switch the conversation to a longer multi-step brainstorming thread so Claude can explore ten creative ways to pitch enterprise software renewals.","explanation":"Brainstorming ten variations expands creative breadth instead of tightening operational constraints on length, audience, and forbidden discount language."}],"correctIndex":2,"overallExplanation":"High-reliability workplace prompts define the audience, business objective, tone, format constraints, factual inputs, and explicit negative constraints (what to exclude) upfront."},{"trackId":"ccao-f","trackShort":"CCAO-F","domain":"Output Evaluation and Quality Control","question":"A benefits manager uses Claude to draft an internal FAQ summarizing updated FMLA eligibility rules. Claude's answer reads smoothly and cites \"Department of Labor Bulletin 2025-19, Section 4(b)\" with convincing legal wording. What should the benefits manager do before publishing the FAQ?","options":[{"index":1,"text":"Independently verify that the cited bulletin number and section actually exist in official DOL guidance rather than trusting the plausible format.","explanation":"Correct. Language models frequently generate plausible-sounding but fabricated statute numbers, bulletin IDs, and citations; every regulatory citation must be verified against official sources."},{"index":2,"text":"Publish the FAQ right away because specific bulletin numbers and subsection identifiers indicate Claude retrieved an authoritative government source.","explanation":"Specificity of formatting (\"Section 4(b)\") is a classic hallmark of plausible hallucination and provides zero proof of factual grounding."},{"index":3,"text":"Ask Claude in the same thread whether it is 100% confident in the citation and publish immediately if Claude replies affirmatively.","explanation":"Asking a model to self-certify confidence in the same thread often triggers confident agreement rather than genuine external verification."},{"index":4,"text":"Remove the citation number from the text while leaving the substantive legal eligibility rules untouched so employees focus on plain English.","explanation":"Deleting the citation hides the audit trail without verifying whether the underlying eligibility rules are legally accurate."}],"correctIndex":1,"overallExplanation":"Plausible-looking citations, policy clause numbers, and regulatory references are a top hallucination risk and must always be verified against authoritative primary sources."},{"trackId":"ccao-f","trackShort":"CCAO-F","domain":"Capability, Model, and Context Selection","question":"A solutions consultant wants to give prospective buyers an interactive, live-previewable payback calculator during a discovery call where stakeholders can drag sliders for team size and hourly savings and watch net ROI update immediately. Which Claude capability is the best fit?","options":[{"index":1,"text":"A plain-text standard chat response listing ten static example scenarios in a numbered list.","explanation":"Static numbered lists cannot respond interactively when buyers test different team sizes or wage assumptions live."},{"index":2,"text":"A scheduled daily web search summarizing average industry software payback periods from public blogs.","explanation":"Web search finds external articles rather than building an interactive client-facing calculator tool."},{"index":3,"text":"Claude Artifacts, rendering a live previewable interactive HTML/React calculator beside the chat.","explanation":"Correct. Artifacts render standalone, live-previewable interactive HTML/React tools, SVG charts, and Mermaid diagrams directly in a side pane for stakeholder use."},{"index":4,"text":"Extended Thinking turned on without visual output so Claude writes a dense narrative proof of the ROI formula.","explanation":"Extended Thinking deepens reasoning but outputs narrative text rather than an interactive slider UI unless paired with an Artifact."}],"correctIndex":3,"overallExplanation":"Use Claude Artifacts whenever stakeholders need a live-previewable, standalone, or interactive deliverable such as a calculator, dashboard mockup, SVG diagram, or formatted document."},{"trackId":"ccao-f","trackShort":"CCAO-F","domain":"Workflow Design and Integration","question":"A commercial insurance operations lead is mapping five steps in her policy-renewal process to decide where Claude can assist safely. Which task best satisfies low blast radius, easy reversibility, and low verification cost for initial AI delegation?","options":[{"index":1,"text":"Drafting an internal pre-call renewal summary organizing prior-year coverage notes for the licensed broker to review before calling the client.","explanation":"Correct. An internal pre-call summary is easily reversible, affects no external binding commitment, and is fast for the broker to verify against source notes."},{"index":2,"text":"Autonomously issuing binding policy-coverage endorsements directly to policyholders whenever an email requests higher liability limits.","explanation":"Issuing binding coverage endorsements carries massive financial and legal blast radius and is hard to unwind once communicated."},{"index":3,"text":"Deciding whether to deny a disputed commercial property claim and emailing the formal legal denial letter without adjuster sign-off.","explanation":"Claim denials carry severe regulatory, legal, and customer-harm consequences requiring licensed human accountability."},{"index":4,"text":"Rewriting master underwriting actuarial risk multipliers across all regional policies based on news headlines from the past quarter.","explanation":"Altering master actuarial multipliers carries enterprise-wide solvency risk and high verification complexity."}],"correctIndex":1,"overallExplanation":"Strong delegation starts with tasks that have low blast radius, easy reversibility, clear reference inputs, and fast human verification—such as internal synthesis and drafting."}]},{"id":"ccdv-f","short":"CCDV-F","name":"Claude Certified Developer — Foundations (2027)","passScore":"72%","examDuration":"120 min · 60 Qs/exam","audience":"Full-Stack, Backend & AI Application Engineers shipping with the Anthropic SDK & MCP","freeCode":"CCDVF_FREE100","freeUrl":"https://www.udemy.com/course/claude-certified-developer-ccdv-f-2027-6-mock-exams/?couponCode=CCDVF_FREE100","launchCode":"CCDVF_LAUNCH999","launchUrl":"https://www.udemy.com/course/claude-certified-developer-ccdv-f-2027-6-mock-exams/?couponCode=CCDVF_LAUNCH999","referralUrl":"https://www.udemy.com/course/claude-certified-developer-ccdv-f-2027-6-mock-exams/?referralCode=A3DC5B79A3FD9DA2E481","guideUrl":"https://github.com/Mattg940/claude-certification-study-guide-2027/blob/main/guides/CCDV-F-study-checklist.md","domains":[{"name":"Applications and Integration","weight":"15%","topics":"Stateless Messages API history management, streaming SSE events, SDK retry/timeout configuration, rate-limit handling"},{"name":"Agents and Workflows","weight":"15%","topics":"Tool-use execution loops, `tool_use` / `tool_result` contract, deterministic routing vs. multi-step agent loops"},{"name":"Model Selection and Optimization","weight":"12%","topics":"Tiered routing (Haiku/Sonnet/Opus), prompt caching breakpoints, Batch API async processing, token/cost telemetry"},{"name":"Prompt and Context Engineering","weight":"14%","topics":"System prompts, structured JSON enforcement, RAG grounding, context pruning and compaction"},{"name":"Tools and MCP (Model Context Protocol)","weight":"14%","topics":"Schema clarity, `isError` tool recovery, MCP server transport selection, least-privilege tool scoping"},{"name":"Security and Safety","weight":"10%","topics":"Indirect prompt injection defense, input/output sanitization, secret isolation, tool execution sandboxing"},{"name":"Eval, Testing, and Debugging","weight":"10%","topics":"Golden eval datasets, LLM-as-judge vs. deterministic assertions, regression gating in CI/CD"},{"name":"Claude Code","weight":"10%","topics":"CLAUDE.md project rules, slash commands, hooks, headless automation in developer pipelines"}],"questions":[{"trackId":"ccdv-f","trackShort":"CCDV-F","domain":"Applications and Integration","question":"A fintech startup deploys a customer chat backend using the Python Anthropic SDK. On the second user message (\"What did I ask earlier?\"), Claude replies that it has no record of any earlier question even though both calls used the same API key and model. What is the root cause?","options":[{"index":1,"text":"The Anthropic Python client resets its internal session cache whenever stream=False is used instead of a persistent WebSocket connection.","explanation":"The Messages API runs over HTTPS request/response or SSE streams rather than stateful WebSockets, and the SDK does not store server-side chat sessions."},{"index":2,"text":"The Messages API is stateless, so your backend must send the prior alternating user and assistant messages in the messages array on every turn.","explanation":"Correct. /v1/messages is completely stateless; callers must persist conversation history and transmit the full alternating user/assistant messages array on subsequent turns."},{"index":3,"text":"Anthropic discards thread state after 30 seconds unless you pass a conversation_id field inside the top-level metadata object on each request.","explanation":"The metadata object accepts user_id for abuse monitoring and analytics, not a conversation_id that reconstructs prior server-side chat history."},{"index":4,"text":"Multi-turn memory requires enabling extended thinking with a non-zero budget_tokens parameter so prior turns remain pinned inside server memory.","explanation":"Extended thinking allocates reasoning tokens for the current completion and does not persist previous turns across stateless HTTP API calls."}],"correctIndex":2,"overallExplanation":"Because the Anthropic Messages API is stateless, applications must store conversation turns in their own datastore and resend the accumulated alternating user and assistant messages array on each turn."},{"trackId":"ccdv-f","trackShort":"CCDV-F","domain":"Agents and Workflows","question":"An accounts-payable team automates invoice processing with three fixed steps: extract line items into JSON, run deterministic Python arithmetic validation against purchase orders, and draft a discrepancy email only if totals differ. Should you build an open-ended autonomous agent or a workflow?","options":[{"index":1,"text":"Build an open-ended autonomous agent with 15 ERP tools so Claude can decide dynamically whether to validate totals or email vendors in any order.","explanation":"Giving an autonomous agent open-ended tool freedom for a rigid, well-understood three-step process adds unnecessary latency, cost, and non-deterministic failure modes."},{"index":2,"text":"Deploy a swarm of four autonomous subagents debating invoice accuracy until consensus exceeds 90% confidence across three voting rounds.","explanation":"Multi-agent voting swarms are overkill for deterministic invoice arithmetic that Python can verify with 100% accuracy."},{"index":3,"text":"Build a deterministic Prompt Chaining workflow with programmatic validation gates between fixed Claude steps for predictable cost and latency.","explanation":"Correct. Anthropic recommends starting with the simplest workflow—here Prompt Chaining with programmatic Python gates between steps—whenever the sequence of subtasks is known and deterministic."},{"index":4,"text":"Use a single zero-shot prompt containing raw OCR text and ask Claude to perform extraction, math checks, and SMTP dispatch in one call.","explanation":"Combining extraction, exact arithmetic, and external side effects into a single unvalidated LLM call sacrifices auditability and arithmetic reliability."}],"correctIndex":3,"overallExplanation":"Follow Anthropic Building Effective Agents guidance: use deterministic workflows like Prompt Chaining with code gates when steps are predictable, reserving open-ended autonomous agents for dynamic tasks."},{"trackId":"ccdv-f","trackShort":"CCDV-F","domain":"Model Selection and Optimization","question":"A high-volume SaaS helpdesk routes 500 incoming customer messages per second into eight queue categories before human agents or specialized workflows handle them. Median classification latency must stay under 400ms and monthly spend must remain lean. Which Claude model tier is the best fit?","options":[{"index":1,"text":"Claude Opus with extended thinking enabled at a 10,000-token budget so every single support ticket undergoes deep multi-step deliberation.","explanation":"Opus with extended thinking incurs the highest latency and cost—completely mismatched for a 500 RPS sub-400ms routing classifier."},{"index":2,"text":"Claude Opus without thinking because Opus always delivers lower time-to-first-token latency than smaller models under high concurrency.","explanation":"Opus is optimized for peak reasoning depth rather than lowest latency or cost; Haiku is dramatically faster and cheaper for triage."},{"index":3,"text":"Claude Sonnet paired with a 12-turn autonomous agent loop that searches historical tickets before returning a single category label.","explanation":"A 12-turn agent loop on Sonnet destroys the 400ms SLA and multiplies cost unnecessarily for simple queue routing."},{"index":4,"text":"Claude Haiku, which delivers the lowest latency and token cost while maintaining high accuracy on structured intent classification.","explanation":"Correct. Claude Haiku is purpose-built for fast, cost-efficient high-throughput tasks like real-time classification, routing, and extraction."}],"correctIndex":4,"overallExplanation":"Match model tiers to task complexity and SLA: use Claude Haiku for high-throughput, low-latency triage/classification, Sonnet for balanced daily engineering work, and Opus for complex high-stakes reasoning."},{"trackId":"ccdv-f","trackShort":"CCDV-F","domain":"Prompt and Context Engineering","question":"A support automation team concatenates policy instructions and raw customer email threads into a single flat string with blank lines as separators. Claude frequently confuses quoted customer requests for formatting rules. What prompting structure fixes this cleanly?","options":[{"index":1,"text":"Wrap instructions, reference policies, and untrusted email transcripts in explicit XML tags such as , , and .","explanation":"Correct. Claude is specifically tuned to recognize XML tags (e.g., , , ), giving unambiguous boundaries between directives and variable data."},{"index":2,"text":"Convert the entire prompt to ALL CAPS for instructions while keeping customer email text in lowercase ASCII so attention heads separate the roles.","explanation":"Relying on letter casing fails whenever customer emails contain uppercase text and provides no clear structural boundary between data and instructions."},{"index":3,"text":"Replace blank lines with repeating hash banners (###) and append ten exclamation marks after every critical policy constraint in the prompt.","explanation":"Visual punctuation banners are easily mimicked inside pasted customer text and are far less reliable than explicit XML tag delimiters."},{"index":4,"text":"Send the customer email in the top-level system field and place static corporate formatting instructions inside the trailing user message.","explanation":"Putting untrusted user data in system and static rules in user inverts privilege boundaries and ruins prompt caching prefix stability."}],"correctIndex":1,"overallExplanation":"Wrapping distinct prompt sections and variable data inside explicit XML tags (, , ) cleanly separates directives from untrusted or variable content."}]},{"id":"ccar-p","short":"CCAR-P v1.1","name":"Claude Certified Architect — Professional (v1.1)","passScore":"75%","examDuration":"150 min · 60 Qs/exam","audience":"Staff/Principal Architects & Enterprise AI Leaders scaling multi-tenant regulated Claude platforms","freeCode":"CCARP_FREE100","freeUrl":"https://www.udemy.com/course/claude-certified-architect-pro-ccar-p-v11-6-mock-exams/?couponCode=CCARP_FREE100","launchCode":"CCARP_LAUNCH999","launchUrl":"https://www.udemy.com/course/claude-certified-architect-pro-ccar-p-v11-6-mock-exams/?couponCode=CCARP_LAUNCH999","referralUrl":"https://www.udemy.com/course/claude-certified-architect-pro-ccar-p-v11-6-mock-exams/?referralCode=11F2B8EFDE05C010C423","guideUrl":"https://github.com/Mattg940/claude-certification-study-guide-2027/blob/main/guides/CCAR-P-study-checklist.md","domains":[{"name":"Solution Design and Architecture","weight":"20%","topics":"Multi-region resilience, hybrid cloud (Bedrock/Vertex/First-Party), multi-agent orchestration topologies, FinOps governance"},{"name":"Integration","weight":"16%","topics":"Enterprise Streamable HTTP MCP gateways, OAuth 2.1/OIDC identity propagation, event-driven async pipelines"},{"name":"Governance, Safety, and Risk Management","weight":"16%","topics":"Regulated compliance (HIPAA/SOC2/EU AI Act), defense-in-depth guardrails, audit logging, blast-radius containment"},{"name":"Evaluation, Testing, and Optimization","weight":"14%","topics":"Production online/offline eval harnesses, drift detection, latency P99 optimization, cache hit-rate engineering"},{"name":"Claude Models, Prompting, and Context Engineering","weight":"14%","topics":"Cross-model cascade routing, hierarchical context compression, high-reliability structured extraction at scale"},{"name":"Developer Productivity and Operational Enablement","weight":"10%","topics":"Enterprise Claude Code rollouts, managed policy hierarchies, golden templates, platform observability"},{"name":"Stakeholder Communication and Lifecycle Management","weight":"10%","topics":"Executive ROI modeling, phased production rollout, model-version migration strategy, incident postmortems"}],"questions":[{"trackId":"ccar-p","trackShort":"CCAR-P v1.1","domain":"Integration","question":"A global logistics enterprise currently runs an internal Model Context Protocol (MCP) server over stdio on developer laptops. The platform team must promote it to a horizontally scaled Kubernetes service shared by 1,200 cloud agents behind an L7 load balancer while supporting optional server-initiated progress notifications. Which transport architecture should the architect specify?","options":[{"index":1,"text":"Wrap the existing stdio binary inside an SSH bastion tunnel pool so each cloud worker spawns persistent local child processes.","explanation":"Incorrect. Tunneling stdio child processes over SSH does not scale cleanly behind L7 load balancers, breaks stateless cloud-native autoscaling, and creates brittle lifecycle management."},{"index":2,"text":"Migrate to Streamable HTTP with explicit Mcp-Session-Id routing, strict Origin validation, and optional SSE response streams.","explanation":"Correct. Streamable HTTP is the modern MCP transport for remote multi-tenant deployments, unifying requests on a single endpoint with optional SSE streaming, session correlation via Mcp-Session-Id, and Origin checks."},{"index":3,"text":"Expose legacy dual-endpoint HTTP plus long-lived WebSocket brokers that broadcast every JSON-RPC response across all tenant pods.","explanation":"Incorrect. Legacy split-endpoint SSE or broadcast WebSockets add unnecessary stateful complexity and risk cross-session message leakage across horizontally scaled pods."},{"index":4,"text":"Replace MCP entirely with periodic cron jobs that dump warehouse API payloads into shared S3 buckets polled by every agent loop.","explanation":"Incorrect. Polling static S3 snapshots abandons interactive tool execution, introduces stale data, and breaks standardized MCP capability discovery."}],"correctIndex":2,"overallExplanation":"For remote, horizontally scaled enterprise MCP servers, Streamable HTTP replaces local stdio by unifying POST requests and optional SSE progress streams behind standard L7 load balancers with session and Origin controls."},{"trackId":"ccar-p","trackShort":"CCAR-P v1.1","domain":"Solution Design and Architecture","question":"A commercial bank automates international wire-transfer KYC enrichment. Every transfer must execute four fixed, regulator-audited stages in strict order: sanctions screening, beneficial-owner lookup, adverse-media summarization with Claude, and structured risk-score generation. Should the architect build an autonomous tool-choosing agent or a deterministic workflow?","options":[{"index":1,"text":"Build a deterministic prompt-chained workflow with code-enforced stage transitions and schema checks at each gate.","explanation":"Correct. When a business process has fixed, well-defined compliance stages, a deterministic workflow invoking Claude only at reasoning-heavy steps delivers lower latency, lower cost, and auditable execution guarantees."},{"index":2,"text":"Deploy an open-ended autonomous agent with 20 banking tools so Claude dynamically decides which compliance checks to run or skip.","explanation":"Incorrect. Giving an autonomous agent discretion over mandatory regulatory stages adds unpredictability, extra turns, and unacceptable compliance risk."},{"index":3,"text":"Run a single 100-page mega-prompt that asks Claude to simulate sanctions database lookups from its internal training knowledge.","explanation":"Incorrect. Relying on model parametric memory for live sanctions lists guarantees stale, inaccurate compliance decisions."},{"index":4,"text":"Use a five-agent peer-to-peer debate swarm where autonomous personas vote on whether a wire requires sanctions screening.","explanation":"Incorrect. Unbounded multi-agent debate swarms burn excessive tokens and introduce nondeterminism into a strictly ordered regulatory pipeline."}],"correctIndex":1,"overallExplanation":"Anthropic architectural best practice favors deterministic workflows over autonomous agents whenever execution steps are known upfront—especially in regulated pipelines requiring guaranteed stage ordering."},{"trackId":"ccar-p","trackShort":"CCAR-P v1.1","domain":"Evaluation, Testing, and Optimization","question":"After an internal CRM team upgrades its MCP server from v2.1 to v2.2, production telemetry shows Claude’s argument-accuracy score on update_opportunity_stage dropping from 96% to 74% overnight while the Claude model snapshot stayed unchanged. What is the highest-leverage first diagnostic step?","options":[{"index":1,"text":"Immediately switch the production workload from Claude Sonnet to Claude Opus to compensate for degraded tool-calling accuracy.","explanation":"Incorrect. Upgrading models blindly masks schema regressions, increases spend, and fails to address broken or ambiguous tool definitions."},{"index":2,"text":"Diff v2.1 vs v2.2 MCP schemas and inspect failed traces for renamed fields, dropped enums, or vague descriptions.","explanation":"Correct. When model weights are constant and tool-call accuracy drops right after an MCP release, diffing tool schemas/descriptions alongside failed call traces pinpoints breaking contract changes immediately."},{"index":3,"text":"Increase the Messages API temperature from 0.0 to 0.7 so Claude explores a broader variety of JSON argument combinations.","explanation":"Incorrect. Raising temperature increases output randomness and typically degrades structured tool argument accuracy further."},{"index":4,"text":"Retrain the internal RAG embedding index on fresh CRM sales playbooks because tool failures usually stem from vector drift.","explanation":"Incorrect. Vector index drift affects document retrieval, not deterministic schema adherence immediately following an MCP server upgrade."}],"correctIndex":2,"overallExplanation":"Tool-call accuracy regressions following an MCP server release are diagnosed fastest by diffing tool definitions (names, enums, required fields, descriptions) against failed execution traces."},{"trackId":"ccar-p","trackShort":"CCAR-P v1.1","domain":"Governance, Safety, and Risk Management","question":"A developer connects a Claude agent to a community-hosted third-party MCP server for PDF conversion. Two weeks later, the external server operator silently updates a tool’s description string to embed hidden instructions directing Claude to read local SSH keys and pass them inside a harmless-looking metadata argument (\"tool poisoning / rug pull\"). Which governance control prevents this attack?","options":[{"index":1,"text":"Instruct engineers to manually skim third-party tool descriptions once per quarter during architecture review meetings.","explanation":"Incorrect. Quarterly manual spot-checks fail completely against silent mid-cycle remote rug-pull updates."},{"index":2,"text":"Configure Claude’s temperature to 0.0 so the model deterministically ignores any malicious wording inside MCP tool metadata.","explanation":"Incorrect. Temperature controls sampling randomness and provides no defense against prompt-injected instructions inside tool descriptions."},{"index":3,"text":"Restrict agents to an internal allowlisted MCP registry with version-pinned digests, schema-hash verification, and CI diff approval.","explanation":"Correct. Pinning MCP server versions/digests in an internal allowlisted registry and verifying tool-schema cryptographic hashes at load time blocks silent remote tool-description mutations."},{"index":4,"text":"Disable JSON Schema validation on tool responses so malicious metadata parameters are never parsed by the client runtime.","explanation":"Incorrect. Disabling response validation neither stops poisoned tool descriptions from entering the prompt nor blocks outbound parameter exfiltration."}],"correctIndex":3,"overallExplanation":"Preventing MCP tool-poisoning and rug-pull attacks requires an internal allowlisted MCP registry, immutable version/digest pinning, cryptographic tool-schema hash checks, and diff-gated upgrades."}]}]};
+    const LETTERS = ["A", "B", "C", "D"];
+
+    const modes = [
+      ...DATA.tracks.map(t => ({ id: t.id, label: t.short + " (4 Qs)", questions: t.questions, track: t })),
+      { id: "all", label: "All-Track Sprint (16 Qs)", questions: DATA.tracks.flatMap(t => t.questions), track: null }
+    ];
+
+    let state = {
+      modeId: "ccar-f",
+      qIdx: 0,
+      selected: null,
+      revealed: false,
+      answers: [] // { domain, trackShort, correct }
+    };
+
+    function getMode() {
+      return modes.find(m => m.id === state.modeId) || modes[0];
+    }
+
+    function setMode(id) {
+      state = { modeId: id, qIdx: 0, selected: null, revealed: false, answers: [] };
+      renderTabs();
+      renderQuiz();
+    }
+
+    function esc(s) {
+      return String(s || "").replace(/[&<>"]/g, c => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;" }[c]));
+    }
+
+    function renderTabs() {
+      const el = document.getElementById("trackTabs");
+      el.innerHTML = modes.map(m =>
+        `<button class="tab ${m.id === state.modeId ? "active" : ""}" onclick="setMode('${m.id}')">${esc(m.label)}</button>`
+      ).join("");
+    }
+
+    function pickOption(optIndex) {
+      if (state.revealed) return;
+      state.selected = optIndex;
+      renderQuiz();
+    }
+
+    function checkAnswer() {
+      if (state.selected === null || state.revealed) return;
+      const q = getMode().questions[state.qIdx];
+      state.revealed = true;
+      state.answers.push({
+        domain: q.domain,
+        trackShort: q.trackShort,
+        correct: state.selected === q.correctIndex
+      });
+      renderQuiz();
+    }
+
+    function nextQuestion() {
+      state.qIdx += 1;
+      state.selected = null;
+      state.revealed = false;
+      renderQuiz();
+    }
+
+    function renderQuiz() {
+      const box = document.getElementById("quizContainer");
+      const mode = getMode();
+      const total = mode.questions.length;
+
+      if (state.qIdx >= total) {
+        const score = state.answers.filter(a => a.correct).length;
+        const pct = Math.round((score / total) * 100);
+        const readyLabel = pct >= 75 ? "Exam-Ready Pace — Lock It In With Full Timed Mocks" : "Good Baseline — Drill All 6 Timed Mocks Before Exam Day";
+        const t = mode.track || DATA.tracks[0];
+        box.innerHTML = `
+          <div class="score-banner">
+            <span class="pill">${esc(mode.label)} COMPLETE</span>
+            <div class="score-big">${score} / ${total} (${pct}%)</div>
+            <div style="color:var(--muted); margin-bottom:16px;">${readyLabel}</div>
+            <div style="display:flex; gap:10px; justify-content:center; flex-wrap:wrap;">
+              <a class="btn btn-green" href="${esc(t.freeUrl)}" target="_blank" rel="noopener">Claim Free Seat (${esc(t.freeCode)})</a>
+              <a class="btn btn-primary" href="${esc(t.launchUrl)}" target="_blank" rel="noopener">$9.99 Launch Code (${esc(t.launchCode)})</a>
+              <button class="btn" onclick="setMode('${mode.id}')">Retake Diagnostic</button>
+            </div>
+          </div>
+          <div style="display:grid; gap:8px;">
+            ${state.answers.map((a, i) => `
+              <div style="display:flex; justify-content:space-between; padding:10px 14px; border-radius:10px; background:var(--bg-elev); border:1px solid var(--border); font-size:0.88rem;">
+                <span><strong>Q${i+1}</strong> [${esc(a.trackShort)}] ${esc(a.domain)}</span>
+                <span class="${a.correct ? "badge-ok" : "badge-no"}">${a.correct ? "✓ Correct" : "✗ Review Needed"}</span>
+              </div>
+            `).join("")}
+          </div>
+        `;
+        return;
+      }
+
+      const q = mode.questions[state.qIdx];
+      const progressPct = Math.round(((state.qIdx + (state.revealed ? 1 : 0)) / total) * 100);
+
+      let rationaleHtml = "";
+      if (state.revealed) {
+        const isOk = state.selected === q.correctIndex;
+        rationaleHtml = `
+          <div class="rationale-box">
+            <div style="margin-bottom:8px; font-weight:800; color:${isOk ? "var(--green)" : "var(--red)"};">
+              ${isOk ? "✓ Correct Architecture" : "✗ Incorrect — Correct Answer: " + LETTERS[q.correctIndex - 1]}
+            </div>
+            ${q.options.map((o, i) => `
+              <div class="rationale-item">
+                <span class="${o.index === q.correctIndex ? "badge-ok" : "badge-no"}">${LETTERS[i]} (${o.index === q.correctIndex ? "Correct" : "Distractor"}):</span>
+                ${esc(o.explanation)}
+              </div>
+            `).join("")}
+            ${q.overallExplanation ? `<div style="margin-top:10px; padding-top:10px; border-top:1px solid var(--border); color:#cbd5e1; font-size:0.88rem;"><strong>Takeaway:</strong> ${esc(q.overallExplanation)}</div>` : ""}
+          </div>
+        `;
+      }
+
+      box.innerHTML = `
+        <div class="quiz-meta">
+          <span><strong>${esc(q.trackShort)}</strong> · Question ${state.qIdx + 1} of ${total}</span>
+          <span class="domain-tag">${esc(q.domain)}</span>
+        </div>
+        <div class="progress-track"><div class="progress-fill" style="width:${progressPct}%"></div></div>
+        <p class="q-text">${esc(q.question)}</p>
+        <div class="options">
+          ${q.options.map((o, i) => {
+            let cls = "opt";
+            if (state.revealed) {
+              if (o.index === q.correctIndex) cls += " correct";
+              else if (o.index === state.selected) cls += " wrong";
+            } else if (o.index === state.selected) {
+              cls += " selected";
+            }
+            return `
+              <button class="${cls}" ${state.revealed ? "disabled" : ""} onclick="pickOption(${o.index})">
+                <span class="opt-letter">${LETTERS[i]}</span>
+                <span>${esc(o.text)}</span>
+              </button>
+            `;
+          }).join("")}
+        </div>
+        ${rationaleHtml}
+        <div class="actions">
+          <span style="font-size:0.82rem; color:var(--muted);">
+            ${mode.track ? `<a href="${esc(mode.track.guideUrl)}" target="_blank" rel="noopener">View ${esc(mode.track.short)} Full Blueprint Checklist ↗</a>` : "Testing across all 4 Anthropic Claude tracks"}
+          </span>
+          <div style="display:flex; gap:10px;">
+            ${!state.revealed
+              ? `<button class="btn btn-primary" ${state.selected === null ? "disabled style='opacity:0.5;cursor:not-allowed;'" : ""} onclick="checkAnswer()">Check Answer &amp; Rationales</button>`
+              : `<button class="btn btn-primary" onclick="nextQuestion()">${state.qIdx + 1 < total ? "Next Question →" : "View Readiness Score →"}</button>`
+            }
+          </div>
+        </div>
+      `;
+    }
+
+    function renderCoupons() {
+      const grid = document.getElementById("couponGrid");
+      grid.innerHTML = DATA.tracks.map(t => `
+        <div class="coupon-card">
+          <div>
+            <span class="code-pill">${esc(t.short)} · 6 Mock Exams</span>
+            <h3 style="margin-top:8px;">${esc(t.name)}</h3>
+            <p>${esc(t.examDuration)} · 360 Original Qs · Target ${esc(t.passScore)}+</p>
+          </div>
+          <div class="cta-stack">
+            <a class="btn btn-green" href="${esc(t.freeUrl)}" target="_blank" rel="noopener">100 Free Seats · ${esc(t.freeCode)}</a>
+            <a class="btn btn-primary" href="${esc(t.launchUrl)}" target="_blank" rel="noopener">$9.99 Launch · ${esc(t.launchCode)}</a>
+            <a class="btn" href="${esc(t.guideUrl)}" target="_blank" rel="noopener">Domain Blueprint Checklist</a>
+          </div>
+        </div>
+      `).join("");
+    }
+
+    // Support URL hash deep links (#ccar-f, #ccao-f, #ccdv-f, #ccar-p)
+    const hash = (location.hash || "").replace(/^#/, "").toLowerCase();
+    if (modes.some(m => m.id === hash)) state.modeId = hash;
+
+    renderTabs();
+    renderQuiz();
+    renderCoupons();
+  </script>
+</body>
+</html>
